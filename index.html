@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="theme-color" content="#fff0f6" />
-<title>A Little Birthday Surprise ♡</title>
+<title>Happy Birthday, Sinthiya Akter ♡</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Noto+Serif+Bengali:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -1865,7 +1865,7 @@
         <span class="hero-crown-badge">🎂 Birthday Queen</span>
       </div>
 
-      <h1 class="stagger-2">Happy Birthday,<br><span class="script" id="heroName">Beautiful!</span></h1>
+      <h1 class="stagger-2">Happy Birthday,<br><span class="script" id="heroName">Sinthiya Akter</span></h1>
       <p class="lead stagger-3">Today is all about your smile. Take a gentle breath, turn up your sound, and step inside a little world of memories made just for you.</p>
       <div class="button-row stagger-4">
         <button class="primary" id="startSurpriseBtn" data-next>Open your surprise <span>♡</span></button>
@@ -1977,7 +1977,7 @@
           </div>
           <div class="voice-meta">
             <span class="voice-badge">♫ Personal Voice Note</span>
-            <h3 class="voice-title">For Your Beautiful Smile</h3>
+            <h3 class="voice-title">For Sinthiya’s Beautiful Smile</h3>
             <p class="voice-sub" id="voiceStateText">Tap play to listen ♡</p>
           </div>
         </div>
@@ -2064,7 +2064,7 @@
         <div class="progress-track"><div class="progress-fill" style="width:83.3%"></div></div>
       </div>
       <p class="eyebrow stagger-1">Words from the heart</p>
-      <h2 class="stagger-2">Written just for <span class="script" id="letterName">you</span></h2>
+      <h2 class="stagger-2">Written just for <span class="script" id="letterName">Sinthiya Akter</span></h2>
 
       <div class="envelope-stage stagger-3">
         <div class="envelope-card" id="envelopeCard" role="button" tabindex="0" aria-label="Open sealed birthday letter">
@@ -2076,7 +2076,9 @@
 
         <article class="letter-paper" id="letterPaper">
           <span class="letter-watermark" aria-hidden="true">✿</span>
-          <p id="letterText">On your special day, I hope life gives you a hundred quiet and beautiful reasons to smile.
+          <p id="letterText">Dear Sinthiya,
+
+On your special day, I hope life gives you a hundred quiet and beautiful reasons to smile.
 
 তোমার মুখের হাসি আমার জন্য আনন্দময়। তোমার জীবনের প্রতিটি মুহূর্ত সুন্দর ও প্রিয় হোক।
 
@@ -2108,7 +2110,7 @@ May your dreams always find their gentle way to you, may your heart stay peacefu
 
       <div class="gift-message" id="giftMessage">
         <div class="final-heart">💗</div>
-        <h2 style="font-size:clamp(32px,5vw,44px)">Happy Birthday!</h2>
+        <h2 style="font-size:clamp(30px,4.8vw,44px)">Happy Birthday, <span class="script" id="finalHeroName">Sinthiya Akter</span>!</h2>
         <p id="finalMessage" style="line-height:1.85;color:#7e4e65;margin:10px auto 0;max-width:520px;font-size:15px">May your days overflow with serenity and laughter, your year bloom with wonderful surprises, and every moment of your life stay beautiful and dear. Never stop shining in your own graceful way.</p>
         <p style="font-family:var(--script);color:var(--rose-deep);font-size:32px;margin:10px 0 4px" id="finalFrom">With lots of love ♡</p>
 
@@ -2198,7 +2200,7 @@ const EMBEDDED_MEDIA = {"voice":"data:audio/wav;base64,UklGRjSVCQBXQVZFZm10IBAAA
 
   // Personalization state
   let person = {
-    to: 'Beautiful!',
+    to: 'Sinthiya Akter',
     from: '',
     letter: $('#letterText').textContent,
     final: $('#finalMessage').textContent
@@ -2850,6 +2852,7 @@ const EMBEDDED_MEDIA = {"voice":"data:audio/wav;base64,UklGRjSVCQBXQVZFZm10IBAAA
   function applyPersonalText() {
     $('#heroName').textContent = person.to;
     $('#letterName').textContent = person.to === 'Beautiful!' ? 'you' : person.to;
+    if ($('#finalHeroName')) $('#finalHeroName').textContent = person.to;
     $('#letterText').textContent = person.letter;
     $('#finalMessage').textContent = person.final;
     $('#letterFrom').textContent = person.from ? `With endless love, ${person.from} ♡` : 'With endless love ♡';
@@ -2866,7 +2869,7 @@ const EMBEDDED_MEDIA = {"voice":"data:audio/wav;base64,UklGRjSVCQBXQVZFZm10IBAAA
   $('#closeModal').addEventListener('click', () => modal.classList.remove('open'));
   modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
   $('#savePersonal').addEventListener('click', () => {
-    person.to = $('#toField').value.trim() || 'Beautiful!';
+    person.to = $('#toField').value.trim() || 'Sinthiya Akter';
     person.from = $('#fromField').value.trim();
     person.letter = $('#letterField').value.trim() || person.letter;
     person.final = $('#finalField').value.trim() || person.final;
